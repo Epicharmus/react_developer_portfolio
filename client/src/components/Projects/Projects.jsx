@@ -22,7 +22,7 @@ function Projects() {
             title: "Habit Tracker",
             description: "An in-progress CRUD app",
             imgUrl: habitTracker,
-            liveLink: ""
+            liveLink: "https://habit-tracker-tl.netlify.app"
         },
         {
             title: "Portfolio",
